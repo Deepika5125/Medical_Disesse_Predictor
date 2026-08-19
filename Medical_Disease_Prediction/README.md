@@ -235,6 +235,6 @@ B.Tech – Artificial Intelligence & Data Science
 
 Mother Theresa Institute of Engineering and Technology
 
-GitHub: https://github.com/deepikanarayanavanam
+GitHub: https://github.com/Deepika5125
 
 
