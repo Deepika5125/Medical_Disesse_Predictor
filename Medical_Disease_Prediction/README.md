@@ -229,12 +229,12 @@ The Random Forest Classifier achieved the best performance and was selected as t
 
 ## 👩‍💻 Author
 
-Gudisinti Sailaja
+Narayanavanam Deepika
 
 B.Tech – Artificial Intelligence & Data Science
 
 Mother Theresa Institute of Engineering and Technology
 
-GitHub: https://github.com/Sailu8677
+GitHub: https://github.com/deepikanarayanavanam
 
 
